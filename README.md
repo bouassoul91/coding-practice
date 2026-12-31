@@ -9,6 +9,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 | # | Problem | Level | Topic | Solution |
 |---|---------|-------|-------|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | [0001_two_sum.py](leetcode/0001_two_sum.py) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | [0002_add_two_numbers.py](leetcode/0002_add_two_numbers.py) |
 
 ## Run a solution
 
