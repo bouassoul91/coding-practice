@@ -10,13 +10,13 @@ Each file has a short note with the idea, the time and space cost, and a date to
 |---|---------|-------|-------|------|-------|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | O(n) | O(n) | [Python](leetcode/0001_two_sum.py) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | O(max(m, n)) | O(max(m, n)) | [Python](leetcode/0002_add_two_numbers.py) |
-| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [TS](leetcode/0011_container_with_most_water.ts) |
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | O(n) | O(n) | [JS](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
-| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two pointers | O(n) | O(1) | [TS](leetcode/0042_trapping_rain_water.ts) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | O(n * k log k) | O(n * k) | [JS](leetcode/0049_group_anagrams.js) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [TypeScript](leetcode/0011_container_with_most_water.ts) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | O(n) | O(n) | [JavaScript](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two pointers | O(n) | O(1) | [TypeScript](leetcode/0042_trapping_rain_water.ts) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | O(n * k log k) | O(n * k) | [JavaScript](leetcode/0049_group_anagrams.js) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass | O(n) | O(1) | [Python](leetcode/0121_best_time_to_buy_and_sell_stock.py) |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | O(n) | Python O(n), JS O(1) | [Python](leetcode/0125_valid_palindrome.py), [JS](leetcode/0125_valid_palindrome.js) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | O(n) | O(n) | [TS](leetcode/0217_contains_duplicate.ts), [JS](leetcode/0217_contains_duplicate.js) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | O(n) | Python O(n), JavaScript O(1) | [Python](leetcode/0125_valid_palindrome.py), [JavaScript](leetcode/0125_valid_palindrome.js) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | O(n) | O(n) | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | O(n) | O(n), or O(1) for version 2 | [Python](leetcode/0242_valid_anagram.py) |
 
 ## Run a solution
