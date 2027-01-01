@@ -11,6 +11,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | [0001_two_sum.py](leetcode/0001_two_sum.py) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | [0002_add_two_numbers.py](leetcode/0002_add_two_numbers.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | [0242_valid_anagram.py](leetcode/0242_valid_anagram.py) |
 
 ## Run a solution
 
