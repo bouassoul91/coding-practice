@@ -6,15 +6,16 @@ Each file has a short note with the idea, the time and space cost, and a date to
 
 ## LeetCode
 
-| # | Problem | Level | Topic | Solution |
-|---|---------|-------|-------|----------|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | [0001_two_sum.py](leetcode/0001_two_sum.py) |
-| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | [0002_add_two_numbers.py](leetcode/0002_add_two_numbers.py) |
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | [JavaScript](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | [0049_group_anagrams.js](leetcode/0049_group_anagrams.js) |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | [Python](leetcode/0125_valid_palindrome.py), [JavaScript](leetcode/0125_valid_palindrome.js) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | [0242_valid_anagram.py](leetcode/0242_valid_anagram.py) |
+| # | Problem | Level | Topic | Time | Space | Solution |
+|---|---------|-------|-------|------|-------|----------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | O(n) | O(n) | [0001_two_sum.py](leetcode/0001_two_sum.py) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | O(max(m, n)) | O(max(m, n)) | [0002_add_two_numbers.py](leetcode/0002_add_two_numbers.py) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [0011_container_with_most_water.ts](leetcode/0011_container_with_most_water.ts) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | O(n) | O(n) | [JavaScript](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | O(n * k log k) | O(n * k) | [0049_group_anagrams.js](leetcode/0049_group_anagrams.js) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | O(n) | Python O(n), JavaScript O(1) | [Python](leetcode/0125_valid_palindrome.py), [JavaScript](leetcode/0125_valid_palindrome.js) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | O(n) | O(n) | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | O(n) | O(n), or O(1) for version 2 | [0242_valid_anagram.py](leetcode/0242_valid_anagram.py) |
 
 ## Run a solution
 

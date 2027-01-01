@@ -1,7 +1,10 @@
 # Valid Anagram (Easy)
 # https://leetcode.com/problems/valid-anagram/
 # Idea: same length, and every letter appears the same number of times in both strings
-# Time: O(n) with a small alphabet (one count per different letter)
+# With lowercase English letters (at most 26 different ones):
+# Time: O(n)   at most 26 rounds, and each .count() reads the string once
+# Space: O(n) for version 1, because s + t creates a new string
+#        O(1) for version 2, because the set holds at most 26 letters
 # Redo on: 2027-01-04
 
 

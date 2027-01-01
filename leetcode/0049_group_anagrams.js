@@ -2,7 +2,8 @@
 // https://leetcode.com/problems/group-anagrams/
 // Idea: sort the letters of each word, anagrams then get the same key ("eat", "tea" -> "aet")
 // n = number of words, k = length of the longest word
-// Time: O(n * k log k), Space: O(n * k)
+// Time: O(n * k log k)  for each of the n words, sorting k letters costs k log k
+// Space: O(n * k)       the map stores a key of up to k letters for up to n words
 // Redo on: 2027-01-06
 
 /**

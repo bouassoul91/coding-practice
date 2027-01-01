@@ -1,7 +1,8 @@
 // Valid Palindrome (Easy)
 // https://leetcode.com/problems/valid-palindrome/
 // Idea: two pointers, one at each end, moving towards each other and skipping unwanted characters
-// Time: O(n), Space: O(1)
+// Time: O(n)   each step moves at least one pointer
+// Space: O(1)  only left and right, no new string
 // Redo on: 2027-01-05
 // See also: 0125_valid_palindrome.py (clean and reverse version)
 

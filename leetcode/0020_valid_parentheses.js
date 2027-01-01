@@ -1,7 +1,8 @@
 // Valid Parentheses (Easy)
 // https://leetcode.com/problems/valid-parentheses/
 // Idea: use a stack, the last bracket opened must be the first one closed
-// Time: O(n), Space: O(n)
+// Time: O(n)   each bracket is pushed and popped at most once
+// Space: O(n)  worst case: the stack holds every bracket, like "(((("
 // Redo on: 2027-01-05
 // See also: 0020_valid_parentheses.java (stops at the first wrong bracket)
 

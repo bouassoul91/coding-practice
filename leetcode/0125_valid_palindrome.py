@@ -1,7 +1,8 @@
 # Valid Palindrome (Easy)
 # https://leetcode.com/problems/valid-palindrome/
 # Idea: keep only letters and digits in lowercase, then compare with the reversed string
-# Time: O(n), Space: O(n)
+# Time: O(n)   clean once, reverse once, compare once
+# Space: O(n)  creates a clean string and a reversed copy
 # Redo on: 2027-01-05
 # See also: 0125_valid_palindrome.js (two pointers, O(1) extra space)
 

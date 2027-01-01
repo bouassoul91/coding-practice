@@ -2,7 +2,9 @@
 # https://leetcode.com/problems/add-two-numbers/
 # Idea: add digit by digit like on paper, and keep the carry for the next round.
 #       A dummy node starts the answer, so every digit is attached the same way.
-# Time: O(max(m, n)), Space: O(max(m, n))
+# m, n = lengths of the two lists
+# Time: O(max(m, n))   one loop over the longer list
+# Space: O(max(m, n))  the answer list grows with the input
 # Redo on: 2027-01-04
 
 

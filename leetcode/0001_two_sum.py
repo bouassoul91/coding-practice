@@ -1,7 +1,8 @@
 # Two Sum (Easy)
 # https://leetcode.com/problems/two-sum/
 # Idea: remember each number's position, then look up the one I need
-# Time: O(n), Space: O(n)
+# Time: O(n)   one loop, and each dictionary lookup is one step
+# Space: O(n)  seen can hold every number
 # Redo on: 2027-01-03
 
 
