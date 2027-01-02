@@ -21,6 +21,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | O(n) | O(n), or O(1) for version 2 | [Python](leetcode/0242_valid_anagram.py) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two pointers | O(n) | O(1) | [Java](leetcode/0344_reverse_string.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary search | O(log n) | O(1) | [Python](leetcode/0704_binary_search.py) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | Set | O(n) | O(1) | [Python](leetcode/1796_second_largest_digit_in_a_string.py) |
 
 ## Run a solution
 
