@@ -19,6 +19,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | O(n) | O(n) | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | O(n) | O(n), or O(1) for version 2 | [Python](leetcode/0242_valid_anagram.py) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two pointers | O(n) | O(1) | [Java](leetcode/0344_reverse_string.java) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary search | O(log n) | O(1) | [Python](leetcode/0704_binary_search.py) |
 
 ## Run a solution
 
