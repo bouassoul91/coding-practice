@@ -10,6 +10,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 |---|---------|-------|-------|------|-------|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | O(n) | O(n) | [Python](leetcode/0001_two_sum.py) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | O(max(m, n)) | O(max(m, n)) | [Python](leetcode/0002_add_two_numbers.py) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | O(n) | O(n) | [Python](leetcode/0009_palindrome_number.py) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [TypeScript](leetcode/0011_container_with_most_water.ts) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | O(n) | O(n) | [JavaScript](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked list | O(n) | O(1), or O(n) for version 2 | [Python](leetcode/0021_merge_two_sorted_lists.py) |
