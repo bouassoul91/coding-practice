@@ -18,6 +18,7 @@ Each file has a short note with the idea, the time and space cost, and a date to
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked list | O(N * k) | O(1) | [Python](leetcode/0023_merge_k_sorted_lists.py) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two pointers | O(n) | O(1) | [TypeScript](leetcode/0042_trapping_rain_water.ts) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | O(n * k log k) | O(n * k) | [JavaScript](leetcode/0049_group_anagrams.js) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | One pass | O(n) | O(1) | [Python](leetcode/0053_maximum_subarray.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass | O(n) | O(1) | [Python](leetcode/0121_best_time_to_buy_and_sell_stock.py) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | O(n) | Python O(n), JavaScript O(1) | [Python](leetcode/0125_valid_palindrome.py), [JavaScript](leetcode/0125_valid_palindrome.js) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Set | O(n) | O(n) | [TypeScript](leetcode/0217_contains_duplicate.ts), [JavaScript](leetcode/0217_contains_duplicate.js) |
