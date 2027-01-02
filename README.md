@@ -4,7 +4,7 @@ My solutions to coding problems in different languages, mainly **Python** and **
 
 | Easy | Medium | Hard | Total |
 |:----:|:------:|:----:|:-----:|
-| 11 | 5 | 2 | **18** |
+| 11 | 5 | 3 | **19** |
 
 **Patterns so far:** hash maps, sets, two pointers, sliding window, stacks, linked lists, binary search
 
@@ -17,6 +17,7 @@ Some files keep a slow and a fast version, to show what changed and why.
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | O(n) | O(n) | [Python](leetcode/0001_two_sum.py) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked list | O(max(m, n)) | O(max(m, n)) | [Python](leetcode/0002_add_two_numbers.py) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding window | O(n * k) | O(k) | [Python](leetcode/0003_longest_substring_without_repeating_characters.py) |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Two pointers | O(m + n) | O(m + n) | [Python](leetcode/0004_median_of_two_sorted_arrays.py) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | O(n) | O(n) | [Python](leetcode/0009_palindrome_number.py) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [TypeScript](leetcode/0011_container_with_most_water.ts) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | O(n) | O(n) | [JavaScript](leetcode/0020_valid_parentheses.js), [Java](leetcode/0020_valid_parentheses.java) |
