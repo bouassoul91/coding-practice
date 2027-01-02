@@ -1,8 +1,14 @@
 # Coding Practice
 
-My daily coding practice, mostly in Python and TypeScript.
+My solutions to coding problems in different languages, mainly **Python** and **TypeScript**. Each one comes with tests, the main idea, and its time and space cost.
 
-Each file has a short note with the idea, the time and space cost, and a date to redo the problem.
+| Easy | Medium | Hard | Total |
+|:----:|:------:|:----:|:-----:|
+| 11 | 5 | 2 | **18** |
+
+**Patterns so far:** hash maps, sets, two pointers, sliding window, stacks, linked lists, binary search
+
+Some files keep a slow and a fast version, to show what changed and why.
 
 ## LeetCode
 
